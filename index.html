@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">MyBrand</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">About</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title"><span class="elegant-font">Welcome to</span> My Portfolio</h1>
+            <h2 class="hero-subtitle">I'm a <span class="typing-text"></span><span class="cursor">|</span></h2>
+            <button class="cta-button">Hire Me</button>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="portfolio-grid">
+                <div class="card">
+                    <img src="/img4.png" alt="Project 1">
+                    <div class="card-overlay">
+                        <h3>Project 1</h3>
+                        <p>A description of the first project.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img2.jpg" alt="Project 2">
+                    <div class="card-overlay">
+                        <h3>Project 2</h3>
+                        <p>A description of the second project.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img3.jpg" alt="Project 3">
+                    <div class="card-overlay">
+                        <h3>Project 3</h3>
+                        <p>A description of the third project.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img6.webp" alt="Project 4">
+                    <div class="card-overlay">
+                        <h3>Project 4</h3>
+                        <p>A description of the fourth project.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img1.jpg" alt="Project 5">
+                    <div class="card-overlay">
+                        <h3>Project 5</h3>
+                        <p>A description of the fifth project.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="/img5.png" alt="Project 6">
+                    <div class="card-overlay">
+                        <h3>Project 6</h3>
+                        <p>A description of the sixth project.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>My Services</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="icon-circle">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive and modern websites from scratch.</p>
+                </div>
+                <div class="service-item">
+                    <div class="icon-circle">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <p>Creating cross-platform mobile applications.</p>
+                </div>
+                <div class="service-item">
+                    <div class="icon-circle">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive and user-friendly interfaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <h2>What Clients Say</h2>
+            <div class="testimonial-box">
+                <p>"Working with this team was a fantastic experience. They delivered high-quality work on time and were very responsive throughout the project."</p>
+                <span>- Sujal saraf , Std of NIT Warangal</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 My Portfolio. All Rights Reserved.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Typing animation for the subheading
+        const typedTextSpan = document.querySelector(".typing-text");
+        const textArray = ["Web Developer", "UI/UX Designer", "Software Engineer"];
+        const typingDelay = 100;
+        const erasingDelay = 50;
+        const newTextDelay = 2000;
+        let textArrayIndex = 0;
+        let charIndex = 0;
+
+        function type() {
+            if (charIndex < textArray[textArrayIndex].length) {
+                typedTextSpan.textContent += textArray[textArrayIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(type, typingDelay);
+            } else {
+                setTimeout(erase, newTextDelay);
+            }
+        }
+
+        function erase() {
+            if (charIndex > 0) {
+                typedTextSpan.textContent = textArray[textArrayIndex].substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(erase, erasingDelay);
+            } else {
+                textArrayIndex++;
+                if (textArrayIndex >= textArray.length) {
+                    textArrayIndex = 0;
+                }
+                setTimeout(type, typingDelay + 1100);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            setTimeout(type, newTextDelay + 250);
+        });
+
+        // Contact form validation and shake effect
+        const contactForm = document.getElementById('contact-form');
+        const submitButton = document.querySelector('.submit-button');
+
+        contactForm.addEventListener('submit', function(e) {
+            const name = contactForm.querySelector('input[name="name"]').value;
+            const email = contactForm.querySelector('input[name="email"]').value;
+            const message = contactForm.querySelector('textarea[name="message"]').value;
+
+            if (!name || !email || !message) {
+                e.preventDefault();
+                submitButton.classList.add('shake');
+                setTimeout(() => {
+                    submitButton.classList.remove('shake');
+                }, 800);
+            }
+        });
+
+        // Testimonials section fade-in on scroll
+        const testimonialsSection = document.getElementById('testimonials');
+        const testimonialBox = document.querySelector('.testimonial-box');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    testimonialBox.classList.add('fade-in');
+                    observer.unobserve(testimonialsSection);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        observer.observe(testimonialsSection);
+    </script>
+</body>
+</html>
